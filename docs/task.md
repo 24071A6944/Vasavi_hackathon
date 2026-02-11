@@ -1,0 +1,18 @@
+
+- [x] Read `client/package.json` and `server/package.json`
+- [x] Start Backend
+- [x] Start Frontend
+- [x] Verify URLs
+- [x] Check backend logs for sensor data
+- [x] Analyze `server/index.js` for sensor endpoints
+- [x] Analyze `esp32_sensor_sender.ino` for sender configuration
+- [x] Verify data flow compatibility
+- [x] User: Update ESP32 IP address
+- [x] User: Verify ESP32 WiFi credentials
+- [x] Send test data to verify backend logging
+- [x] Investigate firewall if no data received
+- [x] Confirm data reception from ESP32
+- [x] Implement `handleGetLocation` in `Advisory.jsx`
+- [x] Add "Get Location" button to `Advisory.jsx`
+- [x] Style "Get Location" button in `Advisory.css`
+- [x] Verify location detection in browser
